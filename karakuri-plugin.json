@@ -1,0 +1,9 @@
+{
+  "id": "route",
+  "name": "経路と移動時間",
+  "version": "0.1.0",
+  "apiVersion": 1,
+  "description": "公共交通の所要時間を調べる道具と、カレンダーの予定に足す移動予定・重なりを見つける道具です",
+  "entry": "./src/index.ts",
+  "capabilities": ["tools", "storage"]
+}
